@@ -30,7 +30,7 @@ class Mistral:
         self.n_kv_heads = self.config["num_key_value_heads"]
         self.head_dim = self.config["hidden_size"] // self.n_heads
         self.eps = self.config["rms_norm_eps"]
-        self.tokenizer = Tokenizer.from_file(str(CHECKPOINT / "tokenizer.json"))
+        self.tokenizer = Tokenizer.from_file(str(CHECKPOINT / "tokenizer.json")).compile()
         self.cpu_weights = {}
         self.gpu_weights = {}
         self.load_checkpoint()

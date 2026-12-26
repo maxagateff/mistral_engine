@@ -1,1 +1,1 @@
-CUDA_VISIBLE_DEVICES=0 GPU_LAYERS=8 python inference.py
+CUDA_VISIBLE_DEVICES=0 GPU_LAYERS=14 python3 inference.py
