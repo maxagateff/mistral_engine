@@ -1,0 +1,4 @@
+safetensors
+tokenizers
+fastapi
+uvicorn
